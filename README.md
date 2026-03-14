@@ -78,18 +78,19 @@ their customers and design targeted marketing strategies.
 ##  Results
 | Metric | Value |
 |---|---|
-| Optimal K (clusters) | 4 |
-| Silhouette Score | 0.493 |
+| Optimal K (clusters) | 5 |
+| Silhouette Score | 0.554 |
 
 ---
 
-## 👥 Customer Segments
+##  Customer Segments
 | Cluster | Annual Income | Spending Score | Label |
 |---|---|---|---|
-| Cluster 0 | 48.260000	 | 56.480000 | Low Income, High Spenders |
-| Cluster 1 | 26.304348 | 20.913043 |  Low Income, Low Spenders |
-| Cluster 2 | 87.000000 | 18.631579 |  High Income, Low Spenders |
-| Cluster 3 | 86.538462 | 82.128205 | High Income, High Spenders |
+| Cluster 0 | 55.296296		 | 49.518519 | Middle Income, Moderate Spenders |
+| Cluster 1 | 86.538462	 | 82.128205 |  High Income, High Spenders |
+| Cluster 2 | 25.727273	 | 79.363636 |  Low Income, High Spenders |
+| Cluster 3 | 88.200000 | 17.114286 | High Income, Low Spenders |
+| Cluster 4 | 26.304348 | 20.913043 | Low Income, Low Spenders |
 
 ---
 
@@ -100,7 +101,7 @@ their customers and design targeted marketing strategies.
 
 ---
 
-## 🔮 Future Work
+## Future Work
 - Include Age and Gender as additional clustering features
 - Apply Hierarchical Clustering for comparison
 - Use clusters to design targeted marketing campaigns
